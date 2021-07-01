@@ -1,5 +1,3 @@
-Welcome to the Java-Chess wiki!
-
 ### Directory Structure of Test Code `./src/tests`.
 
 <pre>
