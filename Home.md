@@ -1,5 +1,22 @@
 Welcome to the Java-Chess wiki!
 
+### Chess Engine with BDD Testing Methods and AI.
+Building chess engine from scratch in the java programming language.
+
+Objective was to develop and test a bug-free standalone game in Java, complete with a GUI and game logic components.
+
+We can set it up as human vs human or human vs computer or even computer vs computer.
+
+## How it works?
+
+The game state is mainly stored as a 2D list of strings, and most of the processing is thus done on a list of strings.
+
+The GUI takes the current state and displays it on the screen. The GUI allows drag and drop movement of pieces as well as click-click movement.
+
+Read till the end to gather more knowledge about how it works and technologies used in here.    
+
+***Focus of this engine is simplicity and readability. This is by no means the optimal way to build the chess engine.***
+
 ## Testing Methods
 
 ### Test-driven development   
@@ -23,14 +40,6 @@ TDD is Test Driven Development means writing a test that fails because the speci
 BDD is Behavior Driven Development means creating an executable specification that fails because the feature doesn't exist, then writing the simplest code that can make the spec pass. You repeat this until a release candidate is ready to ship.
 
 Those seem pretty similar, right? They are. The key difference is the scope. TDD is a development practice while BDD is a team methodology. In TDD, the developers write the tests while in BDD the automated specifications are created by users or testers (with developers wiring them to the code under test.) For small, co-located, developer-centric teams, TDD and BDD are effectively the same.
-
-## How it works?
-
-The game state is mainly stored as a 2D list of strings, and most of the processing is thus done on a list of strings.
-
-The GUI takes the current state and displays it on the screen. The GUI allows drag and drop movement of pieces as well as click-click movement.
-
-***Focus of this engine is simplicity and readability. This is by no means the optimal way to build the chess engine.***
 
 ## Technology
 
